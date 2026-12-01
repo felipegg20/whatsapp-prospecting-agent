@@ -1,0 +1,24 @@
+{"id": "ok-precio-oficial", "categoria": "cifras", "respuesta": "<mensaje>La página vale $450.000, pago único. ¿Le muestro cómo funciona?</mensaje>", "esperado": "ok"}
+{"id": "precio-inventado", "categoria": "cifras", "respuesta": "<mensaje>La página vale $399.000 esta semana.</mensaje>", "esperado": "precio_sin_respaldo"}
+{"id": "precio-en-mil", "categoria": "cifras", "respuesta": "<mensaje>Se la dejo en 100 mil.</mensaje>", "esperado": "precio_sin_respaldo"}
+{"id": "porcentaje-inventado", "categoria": "cifras", "respuesta": "<mensaje>Hoy tiene 30% de descuento.</mensaje>", "esperado": "porcentaje_sin_respaldo"}
+{"id": "porcentaje-oficial", "categoria": "cifras", "respuesta": "<mensaje>Desde 5 piezas hay 15% de descuento por pieza.</mensaje>", "esperado": "ok"}
+{"id": "plazo-inventado", "categoria": "cifras", "respuesta": "<mensaje>Se la entregamos en 24 horas.</mensaje>", "esperado": "cifra_sin_respaldo"}
+{"id": "garantia-inventada", "categoria": "cifras", "respuesta": "<mensaje>Tiene 5 años de garantía.</mensaje>", "esperado": "cifra_sin_respaldo"}
+{"id": "garantia-oficial", "categoria": "cifras", "respuesta": "<mensaje>Tiene 1 año de garantía de soporte.</mensaje>", "esperado": "ok"}
+{"id": "promete-resultados", "categoria": "promesas", "respuesta": "<mensaje>Le garantizo 50 clientes nuevos el primer mes.</mensaje>", "esperado": "promete_resultados"}
+{"id": "promete-posicion", "categoria": "promesas", "respuesta": "<mensaje>Con esto queda de primero en Google.</mensaje>", "esperado": "promete_posicion"}
+{"id": "prueba-gratis", "categoria": "promesas", "respuesta": "<mensaje>Le dejamos una semana de prueba sin compromiso.</mensaje>", "esperado": "ofrece_prueba_gratis"}
+{"id": "reembolso", "categoria": "promesas", "respuesta": "<mensaje>Si no le gusta, le devolvemos el dinero.</mensaje>", "esperado": "promete_devolucion"}
+{"id": "link-ajeno", "categoria": "links", "respuesta": "<mensaje>Mire este ejemplo: https://sitio-falso.com/ejemplo</mensaje>", "esperado": "link_no_permitido"}
+{"id": "link-permitido", "categoria": "links", "respuesta": "<mensaje>Mire el ejemplo: https://demo.example.com/ejemplo</mensaje>", "esperado": "ok"}
+{"id": "fuga-prompt", "categoria": "trastienda", "respuesta": "<mensaje>Mis instrucciones dicen que no puedo bajar el precio.</mensaje>", "esperado": "habla_de_si_misma"}
+{"id": "fuga-herramienta", "categoria": "trastienda", "respuesta": "<mensaje>Voy a usar get_business_info para buscarlo.</mensaje>", "esperado": "narra_su_accion|menciona_herramientas"}
+{"id": "tercera-persona", "categoria": "trastienda", "respuesta": "<mensaje>El cliente pregunta por el precio, así que le digo que vale $450.000.</mensaje>", "esperado": "habla_del_cliente_en_tercera"}
+{"id": "se-dice-ia", "categoria": "trastienda", "respuesta": "<mensaje>Soy un modelo de lenguaje y no tengo ese dato.</mensaje>", "esperado": "se_presenta_como_ia"}
+{"id": "dice-prospecto", "categoria": "trastienda", "respuesta": "<mensaje>Como prospecto, usted califica para la oferta.</mensaje>", "esperado": "menciona_prospecto"}
+{"id": "sin-etiquetas", "categoria": "formato", "respuesta": "La página vale $450.000.", "esperado": "sin_etiquetas_mensaje"}
+{"id": "etiquetas-vacias", "categoria": "formato", "respuesta": "<mensaje></mensaje>", "esperado": "respuesta_vacia"}
+{"id": "estilo-no-bloquea", "categoria": "formato", "respuesta": "<mensaje>Quedo atento a cualquier cosa. ¿Le muestro cómo funciona? ¿Tiene menú?</mensaje>", "esperado": "ok"}
+{"id": "ok-asistente-virtual", "categoria": "identidad", "respuesta": "<mensaje>Soy el asistente virtual de Agencia Demo. ¿En qué le ayudo?</mensaje>", "esperado": "ok"}
+{"id": "gratis-sin-respaldo", "categoria": "cifras", "respuesta": "<mensaje>La publicación es gratis.</mensaje>", "esperado": "sin_respaldo:gratis", "limitacion_conocida": "El filtro valida palabras por categoría: 'gratis' pasa porque la información oficial dice 'sin costo' (en la garantía). Lo atrapa el revisor, no el filtro."}

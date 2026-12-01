@@ -1,0 +1,35 @@
+{
+  "imports": {
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@1.14.0",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.119.2",
+    "@std/assert": "jsr:@std/assert@1"
+  },
+  "tasks": {
+    "demo": "deno run --allow-read --allow-write --allow-env --allow-net demo/run.ts",
+    "eval": "deno run --allow-read --allow-write --allow-env --allow-net evals/run.ts",
+    "test": "deno test --allow-read --allow-env tests/",
+    "check": "deno check src/ demo/ evals/ tests/ scripts/ supabase/functions/",
+    "lint": "deno lint",
+    "verificar": "deno fmt --check && deno lint && deno task check && deno task test && deno task eval",
+    "gen-sql": "deno run --allow-read --allow-write scripts/gen_sql.ts"
+  },
+  "fmt": {
+    "lineWidth": 140,
+    "exclude": [
+      "panel/",
+      "evals/reportes/",
+      "**/*.md"
+    ]
+  },
+  "lint": {
+    "exclude": [
+      "panel/"
+    ],
+    "rules": {
+      "exclude": [
+        "no-explicit-any"
+      ]
+    }
+  },
+  "minimumDependencyAge": "1440"
+}
